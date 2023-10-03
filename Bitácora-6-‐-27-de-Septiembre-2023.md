@@ -1,5 +1,8 @@
 # Actividades
+Aprendimos sobre la autonomía y sus diferentes formas y en estas niveles que permiten diferenciar el grado de la misma autonomía, esto con el objetivo de implementarlo en el robot para que fuese capaz de frenar cuando esta a una distancia específica de un objeto en este caso de los patos.
 
 # Desarrollo de actividades
+Comenzamos con muchas dudas con respecto a las publicaciones de las funciones y cosas de programación, tanto así como el planteamiento del problema y como llevarlo a cabo, con esto estuvimos perdidos al principio, pero los ayudantes nos aclararon las ideas para poder empezar la actividad. Mientras escribíamos el código fuimos decidiendo a cuáles nodos deberían llegar nuestros mensajes, con esto escogimos una forma de enviar el mensaje de detención del vehículo que era la más simple, pero no nos pareció la más correcta, esto es un problema menor que trataremos de mejorar al futuro, para que así sea quizás más eficiente esta acción del robot. También tuvimos que editar el punto focal para así tener una medición más correcta al momento de decidir si frenar o no. A pesar de todo lo realizado no se logró poner a prueba la actividad, y en tanto no sabemos si lo implementado funciona, cabe destacar que esta situación ocurrió porque perdimos tiempo al inicio de la actividad.
 
 # Conclusiones
+En términos generales fue una buena actividad a pesar de no concretarla porque aprendimos mucho de como funciona el robot por dentro en específico de ROS, porque esta actividad tuvo mucho que ver con la creación de nuevos tópicos y nodos que nos permitieran realizar la tarea correspondiente, también logramos aprender de la autonomía que se le podría dar al Robot en un futuro.
